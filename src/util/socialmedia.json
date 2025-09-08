@@ -2,27 +2,19 @@
   "socialIcons": [
     {
       "icon": "facebook",
-      "url": "https://www.facebook.com/stackrolecom"
+      "url": "https://www.facebook.com/AretaCollege/"
     },
     {
       "icon": "instagram",
-      "url": "https://www.instagram.com/stackrole/"
-    },
-    {
-      "icon": "linkedin",
-      "url": "https://in.linkedin.com/company/stackrole"
+      "url": "https://www.instagram.com/areta_informaticscollege/ "
     },
     {
       "icon": "youtube",
-      "url": "https://www.youtube.com/channel/UCc1hYgIP_DzFMMzwLRcbDVQ"
-    },
-    {
-      "icon": "dribbble",
-      "url": "https://dribbble.com/stackrole"
+      "url": "https://www.youtube.com/@aretainformaticscollege6107"
     },
     {
       "icon": "tiktok",
-      "url": "https://tiktok.com/"
+      "url": "https://www.tiktok.com/@areta_informaticscollege"
     }
   ]
 }
