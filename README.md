@@ -176,3 +176,4 @@ Feel free to ping [@stackrole](stackrole) for help regarding your JAMstack websi
 [custom-domain]: https://stackrole.com/adding-custom-domain-netlify
 # 1-minggu
 # 1-minggu
+# anjay-1minggu
