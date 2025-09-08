@@ -175,3 +175,4 @@ Feel free to ping [@stackrole](stackrole) for help regarding your JAMstack websi
 [twitter]: https://twitter.com/stackrole
 [custom-domain]: https://stackrole.com/adding-custom-domain-netlify
 # 1-minggu
+# 1-minggu
